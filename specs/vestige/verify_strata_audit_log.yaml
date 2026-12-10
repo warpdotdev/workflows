@@ -1,0 +1,16 @@
+---
+name: Verify Vestige Strata audit log offline
+command: "vestige strata-verify {{data_dir}}"
+tags:
+  - vestige
+  - security
+  - audit
+description: Verifies the BLAKE3 hash-chained integrity of a local Vestige Strata coding-agent audit log directory offline.
+arguments:
+  - name: data_dir
+    description: Path to the local Vestige data directory containing the Strata ledger
+    default_value: "~/.local/share/vestige"
+source_url: "https://github.com/samvallad33/vestige"
+author: samvallad33
+author_url: "https://github.com/samvallad33"
+shells: []
