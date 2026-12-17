@@ -1,0 +1,38 @@
+---
+name: "python3: print quote follow-up dates and messages (Day 2/5/9)"
+command: |-
+  python3 -c '
+  import sys,datetime
+  client,project,amount,sent=sys.argv[1:5]
+  d=datetime.date.fromisoformat(sent)
+  print(f"Quote follow-up plan: {project} for {client} ({amount}), sent {d.isoformat()}")
+  for n,label in [(2,"gentle check-in"),(5,"answer questions"),(9,"final check-in")]:
+      print(f"Day {n} - {(d+datetime.timedelta(days=n)).isoformat()} - {label}")
+  print()
+  print(f"Day 2: Hi {client}, just checking the {project} quote ({amount}) landed okay. Happy to walk through anything.")
+  print(f"Day 5: Hi {client}, any questions on the {project} quote? I can adjust scope if the budget needs it.")
+  print(f"Day 9: Hi {client}, closing the loop on {project}. Want me to hold a start slot, or revisit later?")
+  ' '{{client}}' '{{project}}' '{{amount}}' '{{quote_date}}'
+tags:
+  - python
+  - shell
+description: "For freelancers who send quotes and forget to chase them. Prints Day 2, Day 5 and Day 9 follow-up dates plus a short copy-ready message for each, from the client, project, amount and the date the quote was sent. Avoid single quotes in the inputs."
+arguments:
+  - name: client
+    description: "Client or company name, no single quotes"
+    default_value: "Acme Studio"
+  - name: project
+    description: "Project name from the quote, no single quotes"
+    default_value: "Website refresh"
+  - name: amount
+    description: "Quoted amount as written on the quote, e.g. $1,200"
+    default_value: "$1,200"
+  - name: quote_date
+    description: "Date the quote was sent, YYYY-MM-DD"
+    default_value: "2026-12-17"
+source_url: "https://faasss.github.io/faasss/tools/"
+author: faasss
+author_url: "https://github.com/faasss"
+shells:
+  - bash
+  - zsh
