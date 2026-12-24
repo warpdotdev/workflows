@@ -1,0 +1,11 @@
+---
+name: "zinnector new: scaffold a WordPress project you can run immediately"
+command: "zinnector new"
+tags:
+  - zinnector
+description: "scaffold a WordPress project you can run immediately"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

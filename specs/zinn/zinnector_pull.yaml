@@ -1,0 +1,11 @@
+---
+name: "zinnector pull: pull a hosted site's files into this project for local dev — and re-run to re-sync"
+command: "zinnector pull"
+tags:
+  - zinnector
+description: "pull a hosted site's files into this project for local dev — and re-run to re-sync"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

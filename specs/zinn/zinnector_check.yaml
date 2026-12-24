@@ -1,0 +1,11 @@
+---
+name: "zinnector check: compare this project against the slot you are about to deploy to"
+command: "zinnector check"
+tags:
+  - zinnector
+description: "compare this project against the slot you are about to deploy to"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

@@ -1,0 +1,11 @@
+---
+name: "zinn deploy: build the directory's pushed git branch, or upload the folder when it has none, and release it (creates the app on first run)"
+command: "zinn deploy"
+tags:
+  - zinn
+description: "build the directory's pushed git branch, or upload the folder when it has none, and release it (creates the app on first run)"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

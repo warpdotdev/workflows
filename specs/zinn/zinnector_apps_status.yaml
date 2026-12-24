@@ -1,0 +1,14 @@
+---
+name: "zinnector apps status: one app: status, release, address, plan, env names"
+command: "zinnector apps status {{app}}"
+tags:
+  - zinnector
+description: "one app: status, release, address, plan, env names"
+arguments:
+  - name: app
+    description: "the app, by name, host or id"
+    default_value: ~
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []
