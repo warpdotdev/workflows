@@ -1,0 +1,11 @@
+---
+name: "zinnector apps deploy: deploy a local folder (no git needed), build a public git repository, or deploy an image"
+command: "zinnector apps deploy"
+tags:
+  - zinnector
+description: "deploy a local folder (no git needed), build a public git repository, or deploy an image"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

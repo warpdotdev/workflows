@@ -1,0 +1,14 @@
+---
+name: "zinnector apps rollback: go back to an earlier release (runs as a new release)"
+command: "zinnector apps rollback {{app}}"
+tags:
+  - zinnector
+description: "go back to an earlier release (runs as a new release)"
+arguments:
+  - name: app
+    description: "the app, by name, host or id"
+    default_value: ~
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

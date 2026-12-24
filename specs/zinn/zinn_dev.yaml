@@ -1,0 +1,11 @@
+---
+name: "zinn dev: run the app locally with the live app's environment variables"
+command: "zinn dev"
+tags:
+  - zinn
+description: "run the app locally with the live app's environment variables"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

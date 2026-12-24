@@ -1,0 +1,11 @@
+---
+name: "zinn login: sign in — with your own account in the browser, or with an API key"
+command: "zinn login"
+tags:
+  - zinn
+description: "sign in — with your own account in the browser, or with an API key"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

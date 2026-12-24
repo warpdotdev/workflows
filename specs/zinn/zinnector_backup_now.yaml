@@ -1,0 +1,11 @@
+---
+name: "zinnector backup now: take an on-demand backup"
+command: "zinnector backup now"
+tags:
+  - zinnector
+description: "take an on-demand backup"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []

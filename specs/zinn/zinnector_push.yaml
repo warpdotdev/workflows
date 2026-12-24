@@ -1,0 +1,11 @@
+---
+name: "zinnector push: pre-flight, push your commits, and deploy"
+command: "zinnector push"
+tags:
+  - zinnector
+description: "pre-flight, push your commits, and deploy"
+arguments: []
+source_url: "https://www.npmjs.com/package/zinnector"
+author: Zinn Digital
+author_url: "https://zinndigital.com"
+shells: []
