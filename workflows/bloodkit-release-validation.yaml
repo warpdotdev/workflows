@@ -1,0 +1,3 @@
+name: BloodKit release validation
+command: npx -y @viktosou/bloodkit release-check
+description: Package Blood→Wasm npm module, run ABI checks and tarball verification (MIT)
